@@ -1,0 +1,12 @@
+# Versions the audit was executed and tested with (Python 3.12, CPU only).
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+statsmodels>=0.14        # TimeSeries_AR (ACF plot, AutoReg)
+torch>=2.2               # Lab7, Lab8, Lab9 neural networks (CPU build is enough)
+scikit-learn-extra>=0.3  # Lab11 KMedoids - see README: needs scikit-learn < 1.6, or the small patch described there
+jupyter
+pytest
